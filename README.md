@@ -51,7 +51,7 @@ $n\in(N,2N]$. Implied constants are absolute unless stated otherwise.
 
 **Saffari–Vaughan.** Assuming RH,
 
-$$\int_1^X \bigl(\psi(x+h)-\psi(x)-h\bigr)^2\,dx \ \ll\ hX\Bigl(\log\frac{2X}{h}\Bigr)^2 \qquad (0<h\le X). \tag{SV}$$
+$$\int_1^X \bigl(\psi(x+h)-\psi(x)-h\bigr)^2\,dx \ \ll\ hX\Bigl(\log\frac{2X}{h}\Bigr)^2 \qquad (0<h\le X). \qquad \text{(SV)}$$
 
 This is quoted as equation (3) in T. H. Chan, arXiv:math/0206292, attributed to B. Saffari and
 R. C. Vaughan, *On the fractional parts of $x/n$ and related sequences. II*, Ann. Inst. Fourier
@@ -61,7 +61,7 @@ $\frac1X\int_0^X\bigl(\sum_{x<n\le x+H}\Lambda(n)-H\bigr)^2dx \ll H(1+\log(X/H))
 
 **Selberg.** Assuming RH,
 
-$$J(x,\delta) := \int_1^x \bigl|\theta(y+\delta y)-\theta(y)-\delta y\bigr|^2\,dy \ \ll\ \delta x^2\log^2 x \qquad (1/x \le \delta \le 1). \tag{S}$$
+$$J(x,\delta) := \int_1^x \bigl|\theta(y+\delta y)-\theta(y)-\delta y\bigr|^2\,dy \ \ll\ \delta x^2\log^2 x \qquad (1/x \le \delta \le 1). \qquad \text{(S)}$$
 
 This is quoted as equation (1) in M. Cully-Hugill and A. W. Dudek, *An explicit mean-value
 estimate for the PNT in intervals*, arXiv:2206.00433, from A. Selberg, *On the normal density of
@@ -128,11 +128,11 @@ For $k > M$ we have $|P_n(k)-k/L| \le \pi(2N)+2N/L \ll N/L$ and $\sum_{k>M}\frac
 so these terms contribute $O(1/L)$. The last term is $O(1/L)$ by Chebyshev's bound. Hence, for
 every $n\in(N,2N]$,
 
-$$f(n)-1 = \sum_{k=1}^{M}\frac{P_n(k)-k/L}{k(k+1)} + O(1/L). \tag{1}$$
+$$f(n)-1 = \sum_{k=1}^{M}\frac{P_n(k)-k/L}{k(k+1)} + O(1/L). \qquad \text{(1)}$$
 
 **Step 2 (Minkowski).** Taking $\|\cdot\|$ of (1),
 
-$$\|f-1\| \le \sum_{k=1}^{M}\frac{\|P(k)-k/L\|}{k(k+1)} + O\bigl(\sqrt N/L\bigr). \tag{2}$$
+$$\|f-1\| \le \sum_{k=1}^{M}\frac{\|P(k)-k/L\|}{k(k+1)} + O\bigl(\sqrt N/L\bigr). \qquad \text{(2)}$$
 
 **Step 3 (large gaps, $K\le k\le M$).** Every prime in $[n-k,n-1]$ satisfies
 $N/2\le p<2N$, so $|\log p - L|\le\log 2$ and $|\Theta_n(k)-LP_n(k)|\le(\log2)P_n(k)$. Writing
@@ -162,7 +162,7 @@ $$\|f-1\| \ll \sqrt N\Bigl(K^{-1/2}+\frac{\log K}{\sqrt L}+\frac1L\Bigr) \ll \sq
 
 that is,
 
-$$\sum_{N<n\le2N}\bigl(f(n)-1\bigr)^2 \ll \frac{N(\log\log N)^2}{\log N} \qquad (N\ge N_0). \tag{3}$$
+$$\sum_{N<n\le2N}\bigl(f(n)-1\bigr)^2 \ll \frac{N(\log\log N)^2}{\log N} \qquad (N\ge N_0). \qquad \text{(3)}$$
 
 **Step 6 (all $n<x$).** All terms are nonnegative, so we may cover $[0,x)$ by $[0,\sqrt x]$ and the
 blocks $(2^j,2^{j+1}]$ with $\sqrt x/2\le 2^j<x$. Pointwise $0\le f(n)\le H_{n-1}\le 1+\log n$, so
