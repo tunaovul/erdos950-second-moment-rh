@@ -1,7 +1,13 @@
 # The de Bruijn–Erdős–Turán second moment (Erdős Problem #950) under the Riemann hypothesis
 
 **Status.** This is an AI-assisted argument. One independent AI review checked it. No human
-expert has checked it, it is not peer reviewed, and there is no Lean proof.
+expert has checked it, and it is not peer reviewed.
+
+**Lean.** The main step, from the mean-square bound (SV) of Section 2 to the two asymptotics
+$\sum_{n< x} f(n) \sim x$ and $\sum_{n< x} f(n)^2 \sim x$, has a Lean 4 proof:
+[erdos950-moments-lean](https://github.com/tunaovul/erdos950-moments-lean). There (SV) is an
+explicit hypothesis. Its derivation from RH and the error terms in the theorem below are not
+formalized.
 
 ## Summary
 
