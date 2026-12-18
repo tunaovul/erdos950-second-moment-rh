@@ -7,10 +7,10 @@ expert has checked it, it is not peer reviewed, and there is no Lean proof.
 
 For $n \ge 1$ let
 
-$$f(n) = \sum_{p<n} \frac{1}{n-p},$$
+$$f(n) = \sum_{p< n} \frac{1}{n-p},$$
 
 where $p$ runs over primes. De Bruijn, Erdős and Turán stated, without proof, that
-$\sum_{n<x} f(n) \sim \sum_{n<x} f(n)^2 \sim x$ ([Er77c, p. 63]). The first asymptotic follows
+$\sum_{n< x} f(n) \sim \sum_{n< x} f(n)^2 \sim x$ ([Er77c, p. 63]). The first asymptotic follows
 from the prime number theorem. The second is the statement
 `Erdos950.erdos_950.variants.debruijn_erdos_turan` in google-deepmind/formal-conjectures
 (together with the first). Tao remarked on the erdosproblems.com forum that it seems to require
@@ -18,10 +18,10 @@ the prime number theorem in almost all short intervals $[x, x + x^\theta]$ for $
 $0$, which is known on the density hypothesis or RH. This note writes out that deduction from RH.
 
 **Theorem.**
-1. (Unconditional.) $\displaystyle\sum_{n<x} f(n) = x + O\!\left(\frac{x}{\log x}\right)$.
-2. (Assuming RH.) $\displaystyle\sum_{n<x} \bigl(f(n)-1\bigr)^2 \ll \frac{x\,(\log\log x)^2}{\log x}$.
-3. (Assuming RH.) Hence $\displaystyle\sum_{n<x} f(n)^2 = x + O\!\left(\frac{x(\log\log x)^2}{\log x}\right)$,
-   so $\sum_{n<x} f(n)^2 \sim x$. Also $\#\{n<x : |f(n)-1|>\varepsilon\} \le \varepsilon^{-2}\sum_{n<x}(f(n)-1)^2 = o(x)$
+1. (Unconditional.) $\displaystyle\sum_{n< x} f(n) = x + O\!\left(\frac{x}{\log x}\right)$.
+2. (Assuming RH.) $\displaystyle\sum_{n< x} \bigl(f(n)-1\bigr)^2 \ll \frac{x\,(\log\log x)^2}{\log x}$.
+3. (Assuming RH.) Hence $\displaystyle\sum_{n< x} f(n)^2 = x + O\!\left(\frac{x(\log\log x)^2}{\log x}\right)$,
+   so $\sum_{n< x} f(n)^2 \sim x$. Also $\#\{n< x : |f(n)-1|>\varepsilon\} \le \varepsilon^{-2}\sum_{n< x}(f(n)-1)^2 = o(x)$
    for every $\varepsilon>0$, so $f(n)\to 1$ along a set of density $1$.
 
 Here $x$ is a positive integer and $n$ runs over $0 \le n < x$ (with $f(0)=f(1)=f(2)=0$), which
@@ -44,20 +44,20 @@ For $n \ge 3$ and $0 \le k \le n-1$ let
 $$P_n(k) = \#\{p : n-k \le p \le n-1\}, \qquad \Theta_n(k) = \sum_{n-k\le p\le n-1}\log p = \theta(n-1)-\theta(n-1-k),$$
 
 so $P_n(0)=0$ and $P_n(n-1)=\pi(n-1)$. For a dyadic block we fix $N$, write $L = \log N$, and use
-the norm $\|a\| = \bigl(\sum_{N<n\le 2N} a_n^2\bigr)^{1/2}$ on sequences indexed by
+the norm $\|a\| = \bigl(\sum_{N< n\le 2N} a_n^2\bigr)^{1/2}$ on sequences indexed by
 $n\in(N,2N]$. Implied constants are absolute unless stated otherwise.
 
 ## 2. The analytic input
 
 **Saffari–Vaughan.** Assuming RH,
 
-$$\int_1^X \bigl(\psi(x+h)-\psi(x)-h\bigr)^2\,dx \ \ll\ hX\Bigl(\log\frac{2X}{h}\Bigr)^2 \qquad (0<h\le X). \qquad \text{(SV)}$$
+$$\int_1^X \bigl(\psi(x+h)-\psi(x)-h\bigr)^2\,dx \ \ll\ hX\Bigl(\log\frac{2X}{h}\Bigr)^2 \qquad (0< h\le X). \qquad \text{(SV)}$$
 
 This is quoted as equation (3) in T. H. Chan, arXiv:math/0206292, attributed to B. Saffari and
 R. C. Vaughan, *On the fractional parts of $x/n$ and related sequences. II*, Ann. Inst. Fourier
 27 (1977), 1–30. O. Gorodetsky (arXiv:2111.00853, Math. Z. 308 (2024)) quotes the same bound as
 Saffari–Vaughan Lemma 7, in the form
-$\frac1X\int_0^X\bigl(\sum_{x<n\le x+H}\Lambda(n)-H\bigr)^2dx \ll H(1+\log(X/H))^2$ for $1\le H\le X$.
+$\frac1X\int_0^X\bigl(\sum_{x< n\le x+H}\Lambda(n)-H\bigr)^2dx \ll H(1+\log(X/H))^2$ for $1\le H\le X$.
 
 **Selberg.** Assuming RH,
 
@@ -67,19 +67,19 @@ This is quoted as equation (1) in M. Cully-Hugill and A. W. Dudek, *An explicit 
 estimate for the PNT in intervals*, arXiv:2206.00433, from A. Selberg, *On the normal density of
 primes in small intervals, and the difference between consecutive primes*, Arch. Math. Naturvid.
 47 (1943), 87–105, second display on p. 172. Their Theorem 1 is an explicit version: assuming RH,
-$J(x,\delta) < 202\,\delta x^2\log^2 x$ for all $x\ge 10^8$ and $0<\delta\le 10^{-8}$.
+$J(x,\delta) < 202\,\delta x^2\log^2 x$ for all $x\ge 10^8$ and $0< \delta\le 10^{-8}$.
 
 What the proof uses is the following consequence.
 
 **Lemma 1 (RH).** There are constants $c_1\in(0,1/2]$ and $N_0$ such that for $N\ge N_0$ and
 integers $1\le k\le c_1N$,
 
-$$\sum_{N<n\le 2N}\bigl(\Theta_n(k)-k\bigr)^2 \ \ll\ kN\log^2 N.$$
+$$\sum_{N< n\le 2N}\bigl(\Theta_n(k)-k\bigr)^2 \ \ll\ kN\log^2 N.$$
 
 *Proof from (SV), with $c_1 = 1/2$.* For $x\in[n-1,n)$ and integer $k$, $\theta(x)-\theta(x-k) =
 \theta(n-1)-\theta(n-1-k) = \Theta_n(k)$, because $\theta$ is constant on $[m, m+1)$. Hence
 
-$$\sum_{N<n\le 2N}\bigl(\Theta_n(k)-k\bigr)^2 = \int_N^{2N}\bigl(\theta(x)-\theta(x-k)-k\bigr)^2dx.$$
+$$\sum_{N< n\le 2N}\bigl(\Theta_n(k)-k\bigr)^2 = \int_N^{2N}\bigl(\theta(x)-\theta(x-k)-k\bigr)^2dx.$$
 
 The same identity holds with $\psi$. Substituting $y = x-k$ and using (SV) with $X = 2N$,
 
@@ -118,7 +118,7 @@ $$f(n) = \sum_{d=1}^{n-1}\frac{P_n(d)-P_n(d-1)}{d} = \sum_{k=1}^{n-2}\frac{P_n(k
 
 The same identity with $P_n(k)$ replaced by $k/L$ gives
 
-$$m(n) := \sum_{k=1}^{n-2}\frac{k/L}{k(k+1)} + \frac{1}{L} = \frac{H_{n-1}}{L} = 1+O(1/L) \qquad (N<n\le 2N),$$
+$$m(n) := \sum_{k=1}^{n-2}\frac{k/L}{k(k+1)} + \frac{1}{L} = \frac{H_{n-1}}{L} = 1+O(1/L) \qquad (N< n\le 2N),$$
 
 where $H_m$ is the $m$-th harmonic number. Subtracting,
 
@@ -144,14 +144,14 @@ By Lemma 1, $\|P(k)-k/L\| \ll \sqrt{kN} + k\sqrt N/L^2$. Therefore
 
 $$\sum_{K\le k\le M}\frac{\|P(k)-k/L\|}{k(k+1)} \ll \sqrt N\sum_{k\ge K}k^{-3/2} + \frac{\sqrt N}{L^2}\sum_{k\le M}\frac1k \ll \sqrt N\Bigl(K^{-1/2}+\frac1L\Bigr).$$
 
-**Step 4 (small gaps, $k<K$).** Here no information on primes in short intervals is needed.
+**Step 4 (small gaps, $k< K$).** Here no information on primes in short intervals is needed.
 Since $0\le P_n(k)\le k$,
 
-$$\sum_{N<n\le2N}P_n(k)^2 \le k\sum_{N<n\le2N}P_n(k) = k\sum_{d=1}^{k}\#\{n\in(N,2N] : n-d \text{ prime}\} \le k^2\pi(2N),$$
+$$\sum_{N< n\le2N}P_n(k)^2 \le k\sum_{N< n\le2N}P_n(k) = k\sum_{d=1}^{k}\#\{n\in(N,2N] : n-d \text{ prime}\} \le k^2\pi(2N),$$
 
 so $\|P(k)\|\ll k\sqrt{N/L}$, and $\|k/L\| = k\sqrt N/L$. Hence $\|P(k)-k/L\|\ll k\sqrt{N/L}$ and
 
-$$\sum_{k<K}\frac{\|P(k)-k/L\|}{k(k+1)} \ll \sqrt{\frac NL}\sum_{k<K}\frac1{k+1} \ll \sqrt N\,\frac{\log K}{\sqrt L}.$$
+$$\sum_{k< K}\frac{\|P(k)-k/L\|}{k(k+1)} \ll \sqrt{\frac NL}\sum_{k< K}\frac1{k+1} \ll \sqrt N\,\frac{\log K}{\sqrt L}.$$
 
 (This part includes the "diagonal" contribution of each prime to its own neighbours; it is an
 error term, of size about $\sqrt{N/L}$ per fixed $k$.)
@@ -162,34 +162,34 @@ $$\|f-1\| \ll \sqrt N\Bigl(K^{-1/2}+\frac{\log K}{\sqrt L}+\frac1L\Bigr) \ll \sq
 
 that is,
 
-$$\sum_{N<n\le2N}\bigl(f(n)-1\bigr)^2 \ll \frac{N(\log\log N)^2}{\log N} \qquad (N\ge N_0). \qquad \text{(3)}$$
+$$\sum_{N< n\le2N}\bigl(f(n)-1\bigr)^2 \ll \frac{N(\log\log N)^2}{\log N} \qquad (N\ge N_0). \qquad \text{(3)}$$
 
-**Step 6 (all $n<x$).** All terms are nonnegative, so we may cover $[0,x)$ by $[0,\sqrt x]$ and the
-blocks $(2^j,2^{j+1}]$ with $\sqrt x/2\le 2^j<x$. Pointwise $0\le f(n)\le H_{n-1}\le 1+\log n$, so
+**Step 6 (all $n< x$).** All terms are nonnegative, so we may cover $[0,x)$ by $[0,\sqrt x]$ and the
+blocks $(2^j,2^{j+1}]$ with $\sqrt x/2\le 2^j< x$. Pointwise $0\le f(n)\le H_{n-1}\le 1+\log n$, so
 $n\le\sqrt x$ contributes $O(\sqrt x\log^2x)$. For the blocks, (3) with $\log 2^j\ge\frac12\log x-1$
-gives a total of $\ll \frac{(\log\log x)^2}{\log x}\sum_{2^j<x}2^j \ll \frac{x(\log\log x)^2}{\log x}$.
+gives a total of $\ll \frac{(\log\log x)^2}{\log x}\sum_{2^j< x}2^j \ll \frac{x(\log\log x)^2}{\log x}$.
 This proves Part 2. $\square$
 
 ## 4. Proof of Part 1 (unconditional)
 
 For an integer $x\ge3$,
 
-$$\sum_{n<x}f(n) = \sum_{p<x}\ \sum_{d=1}^{x-1-p}\frac1d = \sum_{p<x}H_{x-1-p}.$$
+$$\sum_{n< x}f(n) = \sum_{p< x}\ \sum_{d=1}^{x-1-p}\frac1d = \sum_{p< x}H_{x-1-p}.$$
 
 Since $H_m = \log(m+1)+O(1)$ for $m\ge0$, this is
-$\sum_{p<x}\log(x-p) + O(\pi(x)) = \pi(x)\log x - \sum_{p<x}\log\frac{x}{x-p} + O(\pi(x))$.
+$\sum_{p< x}\log(x-p) + O(\pi(x)) = \pi(x)\log x - \sum_{p< x}\log\frac{x}{x-p} + O(\pi(x))$.
 The prime number theorem gives $\pi(x)\log x = x+O(x/\log x)$. For the middle sum, primes
 $p\le x/2$ contribute at most $\pi(x)\log2$. For $p>x/2$ write $x-p\in[2^i,2^{i+1})$; by the
 Brun–Titchmarsh inequality there are $\ll 2^i/(i+1)$ such primes, each with weight
 $\le\log(x/2^i)$. The terms with $2^i\le\sqrt x$ give $O(\sqrt x\log x)$, and the rest give
 $\ll\frac{x}{\log x}\sum_{j\ge0}(j+1)2^{-j} \ll \frac{x}{\log x}$, where $j = \lfloor\log_2x\rfloor-i$.
-Hence $\sum_{n<x}f(n) = x+O(x/\log x)$. $\square$
+Hence $\sum_{n< x}f(n) = x+O(x/\log x)$. $\square$
 
 ## 5. Proof of Part 3
 
 Since $n$ runs over $x$ integers,
 
-$$\sum_{n<x}f(n)^2 = \sum_{n<x}\bigl(f(n)-1\bigr)^2 + 2\sum_{n<x}f(n) - x = x + O\Bigl(\frac{x(\log\log x)^2}{\log x}\Bigr)$$
+$$\sum_{n< x}f(n)^2 = \sum_{n< x}\bigl(f(n)-1\bigr)^2 + 2\sum_{n< x}f(n) - x = x + O\Bigl(\frac{x(\log\log x)^2}{\log x}\Bigr)$$
 
 by Parts 1 and 2. This gives both the upper and the lower bound, so no separate lower-bound
 argument is needed. $\square$
@@ -209,7 +209,7 @@ argument is needed. $\square$
   the natural route. That issue recalls that this input is known unconditionally only for
   $\theta>2/15$ (Guth–Maynard).
 - **Size of the variance.** The bound in Part 2 is probably off by $(\log\log x)^2$. Numerically
-  (Section 7), $\frac{\log x}{x}\sum_{n<x}(f(n)-1)^2$ stays near $1.4$, which suggests order
+  (Section 7), $\frac{\log x}{x}\sum_{n< x}(f(n)-1)^2$ stays near $1.4$, which suggests order
   $x/\log x$. We do not prove a lower bound.
 - **Novelty.** The argument is a standard use of Selberg's and Saffari–Vaughan's mean-square
   bound. An expert would likely see it as routine, and Tao's forum remark already points to it.
@@ -222,7 +222,7 @@ argument is needed. $\square$
 $f(n)$ was computed for $n<10^7$ by FFT convolution of the prime indicator with $1/d$, checked
 against direct summation at several $n$.
 
-| $x$ | $\frac1x\sum_{n<x}f(n)$ | $\frac1x\sum_{n<x}f(n)^2$ | $\frac1x\sum_{n<x}(f(n)-1)^2$ | same $\times\log x$ |
+| $x$ | $\frac1x\sum_{n< x}f(n)$ | $\frac1x\sum_{n< x}f(n)^2$ | $\frac1x\sum_{n< x}(f(n)-1)^2$ | same $\times\log x$ |
 |---|---|---|---|---|
 | $10^3$ | 1.1079 | 1.3685 | 0.1527 | 1.05 |
 | $10^4$ | 1.0905 | 1.3181 | 0.1371 | 1.26 |
@@ -234,7 +234,7 @@ Both moments approach $1$ slowly, at a rate of about $c/\log x$, as Parts 1–3 
 the second moment is still $18\%$ above $x$, so the numbers are consistent with the theorem but
 cannot confirm the limit by themselves. For $n<10^7$, $\max f = 2.63$ and $\min_{n>100}f = 0.60$.
 
-Lemma 1 at $N = 5\cdot10^6$: the ratio $\sum_{N<n\le2N}(\Theta_n(k)-k)^2/(kN\log N)$ equals
+Lemma 1 at $N = 5\cdot10^6$: the ratio $\sum_{N< n\le2N}(\Theta_n(k)-k)^2/(kN\log N)$ equals
 $0.96, 0.79, 0.64, 0.47, 0.30, 0.16, 0.05$ for $k = 1, 10, 10^2, \dots, 10^6$. These are far below
 the bound $kN\log^2N$ that the proof uses.
 
@@ -284,7 +284,7 @@ Every $\delta$ used lies in $I$: $\delta\ge h/(3X)\ge 1/(3X)$ and $\delta\le 3h/
 Multiplying by $2/h$ and adding gives the claim. $\square$
 
 **Lemma 1 from the claim.** As in Section 2,
-$\sum_{N<n\le2N}(\Theta_n(k)-k)^2 = \int_{N-k}^{2N-k}\Delta(y,k)^2dy$. For $k\le N/2$ this
+$\sum_{N< n\le2N}(\Theta_n(k)-k)^2 = \int_{N-k}^{2N-k}\Delta(y,k)^2dy$. For $k\le N/2$ this
 range lies in $[N/2,N]\cup[N,2N]$. Apply the claim with $X = N/2$ and $X = N$; this needs
 $k\le\delta_0N/6$. So Lemma 1 holds with $c_1 = \delta_0/6$ and an explicit constant, with no
 prime-power step.
